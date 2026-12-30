@@ -1,0 +1,11 @@
+customtkinter==5.2.2
+
+# Python 3.10 - 3.12 (şartnamedeki sürümler)
+matplotlib==3.8.4; python_version < "3.13"
+pandas==2.2.2; python_version < "3.13"
+numpy==1.26.4; python_version < "3.13"
+
+# Python 3.13 ve üzeri (3.15 dahil)
+matplotlib==3.11.2; python_version >= "3.13"
+pandas==3.1.2; python_version >= "3.13"
+numpy==2.6.0; python_version >= "3.13"
